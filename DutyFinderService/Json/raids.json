@@ -37,8 +37,7 @@
     "Section": "The Binding Coil of Bahamut",
     "Patch": "2.0",
     "Level": 50,
-    "Difficulty": "Normal",
-    "AchievementId": 747
+    "Difficulty": "Normal"
   },
   {
     "Name": "The Binding Coil of Bahamut - Turn 5",
@@ -48,7 +47,8 @@
     "Section": "The Binding Coil of Bahamut",
     "Patch": "2.0",
     "Level": 50,
-    "Difficulty": "Normal"
+    "Difficulty": "Normal",
+    "AchievementId": 747
   },
   {
     "Name": "The Second Coil of Bahamut - Turn 1",
